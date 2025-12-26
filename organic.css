@@ -1,0 +1,285 @@
+@font-face {
+    font-family: "Orbito";
+    src: url("orbito.otf");
+}
+*{
+    margin: 0;
+}
+.home{
+    height: 100vh;
+    width: 100%;
+    background-color: cornflowerblue;
+    background: url(https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/slides/slide.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+}
+.home>header{
+    height: 40%;
+    width: 100%;
+    /* background-color: aliceblue; */
+    
+    justify-content: center;
+}
+section{
+    height: 120px;
+    width: 85%;
+    
+
+}
+section>header{
+    height: 35%;
+    width: 100%;
+    background: rgba(78, 78, 78, 0.352);
+    backdrop-filter: blur(3px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header>.header-item{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    a{
+        display: flex;
+        gap: 10px;
+        color: white;
+        text-decoration: none;
+    }
+
+}
+section>nav{
+    height: 65%;
+    width: 100%;
+    background-color: limegreen;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+nav>.nav-item{
+    width: 50%;
+    /* background-color: aliceblue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    a:hover{
+        transform: scale(1.1);
+        transition: all 0.3s ease-in-out;
+        /* .b1:not{
+            transform: rotate(180deg);
+            transition: all 0.5s ease;
+        } */
+    }
+}
+.bi{
+    display: inline-block;
+}
+/* nav a:hover:not(:nth-child(5)) .bi{
+    transform: rotate(180deg);
+     transition: all 0.5s ease;
+} */
+nav a:hover .down{
+    transform: rotate(180deg);
+    transition: all 0.5s ease;
+}
+.org{
+   color: aliceblue;
+   font-size: 4rem;
+   display: flex;
+   
+    margin-top: 40px;
+    text-align: center;
+    justify-content: center;
+   
+
+}
+.org1{
+    color: green;
+    justify-content: center;
+    align-items: center;
+}
+.para{
+    align-items: center;
+    justify-content: center;
+    font-size:2rem ;
+}
+.parent{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin-top: 20px;
+}
+.btn{
+    text-align: center;
+    border-radius: 15px;
+    background-color:yellow ;
+    color:black;
+    justify-content: center;
+    margin-left: 450px;
+    margin-top: 30px;
+}
+.btn:hover{
+    background-color: blue;
+   
+}
+.main{
+    font-size: 2rem;
+    text-align: center;
+    justify-content: center;
+
+}
+.big{
+    height:450px ;
+    width: 380px;
+    border: 2px beige solid;
+    display: inline-block;
+     margin-right: 200px;
+    margin-top:100px;
+    margin-left: 190px;
+}
+.box{
+    height: 100vh;  
+    width: 100%;
+    background-color: white;
+   
+    
+}
+.child{
+    background-image:url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/choose/choose1.png") ;
+    background-repeat: no-repeat;
+    height: 350px;
+    width:750px;
+}
+.product{
+    min-height: 100vh;
+    min-width: 100%;
+}
+.product-program{
+    height: 50vh;
+    background-color:rgb(218, 218, 193);
+   display: inline-block;
+}
+.featured-product{
+    background-color: white;
+}
+.product-category{
+    background-color: aliceblue;
+}
+.product-bestseller{
+    background-color: white;
+}
+/* recent blogs */
+
+.recentblogs{
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.recentblogs>.allblogs{
+    height: 100vh;
+    width: 85%;
+    background-color: white;
+}
+.recentblogs>h2{
+    font-size: 2rem;
+    color: green;
+}
+.organic2{
+    font-size: 2rem;
+    color: green;
+}
+.organic{
+    font-size:2rem;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 2div */
+.h2{margin-top: 40px;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    font-size: 2rem;
+    margin-left: 700px;
+   
+}
+.h3{
+    margin-top: 20px;
+    margin-left: 780px;
+   
+}
+.images{
+    height: 450px;
+    width: 300px;
+    border: bisque 2px solid;
+    display: inline-block;
+    margin-top: 150px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+.img1{
+    height:30vh ;
+    width: 100%;
+   
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-image: url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/choose/choose1.png");
+}
+.img2{
+      height:30vh ;
+    width: 100%;
+   
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-image:url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/choose/choose2.png") ;
+}
+.img3{
+    height:30vh ;
+    width: 100%;
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-image: url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/choose/choose3.png");
+}
+.img4{
+    height:30vh ;
+    width: 100%;
+    background-size: cover;
+    background-repeat:no-repeat;
+    background-image: url("https://trial.ovationthemes.com/agriculture-farming/wp-content/themes/agriculture-farming-pro/assets/images/choose/choose4.png");
+}
+.product-program button{
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 100px;
+    height: 40px;
+    width: 80px;
+    margin-bottom:40px;
+    background-color: blue;
+    border-radius: 20px;
+}
+.product-program h3+p{
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    display: flex;
+    margin-top: 15px;
+
+}
+.product-program div+h3{
+    align-items: center;
+    justify-content: center;
+    margin-left: 55px;
+    margin-top: 10px;
+}
+
